@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">RapidWheel</string>
+    <string name="title_activity_wheel">Rapid Wheel</string>
+    <string name="actions_editor_apps_section_title">Apps</string>
+    <string name="actions_editor_actions_section_title">Actions</string>
+    <string name="actions_editor_order_section_title">Reorder</string>
+    <string name="app_name_cache_preference_file_key">app_name_cache</string>
+</resources>
